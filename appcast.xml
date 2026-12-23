@@ -2,5 +2,28 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>Clipanda</title>
+        <item>
+            <title>0.1.0-beta.1</title>
+            <sparkle:channel>beta</sparkle:channel>
+            <pubDate>Wed, 23 Dec 2026 18:14:01 +0200</pubDate>
+            <sparkle:version>1</sparkle:version>
+            <sparkle:shortVersionString>0.1.0-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:fullReleaseNotesLink>
+                https://appitstudio.github.io/clipanda-updates/release-notes.html</sparkle:fullReleaseNotesLink>
+            <description><![CDATA[
+        <h2>Clipanda 0.1.0 Beta 1 — Make your first app demo 🎬</h2>
+        <p>Turn your app’s screenshots or a guided walkthrough into a video you can edit on your Mac.</p>
+        <h3>Try it out</h3>
+        <ul>
+        <li><strong>Set up Clipanda.</strong> Enter your beta key, then try the sample or connect your own app and AI service.</li>
+        <li><strong>Edit your clip.</strong> Adjust the camera, timing, captions and sound, then export a video for the platform you use.</li>
+        <li><strong>Get beta updates.</strong> Choose Clipanda → Check for Updates… to check for the next build.</li>
+        </ul>
+        <p>Requires an Apple silicon Mac running macOS 13 or later and a Clipanda license key.</p>
+            ]]></description>
+
+            <enclosure url="https://github.com/AppitStudio/clipanda-updates/releases/download/v0.1.0-beta.1/Clipanda.dmg" length="265424711" type="application/octet-stream" sparkle:edSignature="jPj1zYBYRnvD5Xdd/6zoYqQWiL7MglpHtRJ4gThl2VOaIxcczBW/tP5zzfkFRitAuza137gZy2BIaLnANQgXCA=="/>
+        </item>
     </channel>
 </rss>
