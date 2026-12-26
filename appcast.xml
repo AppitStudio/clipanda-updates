@@ -3,6 +3,58 @@
     <channel>
         <title>Clipanda</title>
         <item>
+            <title>0.1.0-beta.3</title>
+            <sparkle:channel>beta</sparkle:channel>
+            <pubDate>Sat, 26 Dec 2026 16:01:42 +0200</pubDate>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>0.1.0-beta.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:fullReleaseNotesLink>
+                https://appitstudio.github.io/clipanda-updates/release-notes.html</sparkle:fullReleaseNotesLink>
+            <description><![CDATA[
+        <h2>Clipanda 0.1.0 Beta 3 — Wide, vertical and in the background! 🐼</h2>
+        <h3>New</h3>
+        <ul>
+        <li><strong>Every video in two shapes:</strong> Clipanda now makes each story as Full Screen and Vertical, from one request and on one card. Vertical shows your app on a 3D phone or on a whole Mac desktop that zooms in on what matters.</li>
+        <li><strong>App kit:</strong> right after learning, Clipanda builds a working copy of your app and uses it to make your videos. The board shows each step and the time left. If you stop, quit or reach a usage limit, it picks up where it left off.</li>
+        <li><strong>Move to Background:</strong> a long AI edit no longer keeps you waiting. Send it to the background, work on another video, and Clipanda tells you when it’s done.</li>
+        <li><strong>Change the background:</strong> pick another background for a finished video right in the editor, or add your own picture.</li>
+        <li><strong>Video styles:</strong> choose one of ten built-in styles, let Clipanda vary them, or give it example videos whose look you like.</li>
+        <li><strong>Web apps in a window:</strong> show your web app in a browser window on a desktop, or let the page fill the frame. Web app projects are marked Beta.</li>
+        <li><strong>More ways to start:</strong> create projects for iPhone, Android and other apps, and drop in your own screenshots.</li>
+        </ul>
+        <h3>Improved</h3>
+        <ul>
+        <li><strong>Better stories:</strong> videos follow one clear flow, and the pointer lands on what it clicks.</li>
+        <li><strong>Videos are checked for you:</strong> if something looks wrong in a Full Screen or Vertical export, Clipanda tries to repair it. If it still isn’t right, the video says “Needs a look” and why.</li>
+        <li><strong>Simpler clip cards:</strong> every card shows one status and one button. When something is wrong, a short message explains it and offers the next step.</li>
+        <li><strong>AI edits on Vertical and Square:</strong> change these versions with AI, or remove one you don’t need.</li>
+        <li><strong>Permissions first:</strong> Clipanda asks for everything macOS needs before it starts learning your app.</li>
+        <li><strong>Longer learning:</strong> let Clipanda explore your app for up to 2 hours. It goes on from what it already knows and sums up the result in a few sentences.</li>
+        <li><strong>Working or stuck?</strong> long tasks show their latest sign of progress and offer Restart if they may be stuck.</li>
+        <li><strong>Ask before you lose work:</strong> if you quit while Clipanda is busy, it lists what is still running and what would be lost.</li>
+        <li><strong>Fresh animations:</strong> the built-in animations are redrawn, and there are new ones for chat, maps, scrolling pages and more.</li>
+        </ul>
+        <h3>Fixed</h3>
+        <ul>
+        <li><strong>Missing app in videos:</strong> in some exports your app almost disappeared when the camera zoomed in. It now stays in the picture.</li>
+        <li><strong>Frozen window:</strong> analyzing example videos no longer freezes Clipanda.</li>
+        <li><strong>Videos that kept failing:</strong> a video that could not be finished is written again. If it still can’t work, Clipanda says so and offers another idea.</li>
+        <li><strong>Flickering glass:</strong> see-through panels no longer flicker in the editor’s preview.</li>
+        <li><strong>Render button:</strong> Render on a clip’s card starts the export again.</li>
+        <li><strong>Chrome warning:</strong> Clipanda no longer causes the “Google Chrome cannot be opened” message.</li>
+        </ul>
+        <h3>Good to know</h3>
+        <ul>
+        <li><strong>Approve your projects once:</strong> Clipanda now asks before it runs a project’s commands or opens its app, also for projects you already have.</li>
+        <li><strong>Sound:</strong> new videos have no sound unless you turn it on or ask for it. Projects you made earlier export louder than before.</li>
+        </ul>
+        <p>Requires an Apple silicon Mac running macOS 13 or later and a Clipanda license key.</p>
+            ]]></description>
+
+            <enclosure url="https://github.com/AppitStudio/clipanda-updates/releases/download/v0.1.0-beta.3/Clipanda.dmg" length="147265668" type="application/octet-stream" sparkle:edSignature="uFcnn/6KsW6Uda+hZ9t53STMydQbOaGL4uyxodrvMH8vLWS/JeJraJo8opPZpuwUEQKOpwW+morKJg+x4mlSBA=="/>
+        </item>
+        <item>
             <title>0.1.0-beta.2</title>
             <sparkle:channel>beta</sparkle:channel>
             <pubDate>Wed, 23 Dec 2026 23:16:56 +0200</pubDate>
