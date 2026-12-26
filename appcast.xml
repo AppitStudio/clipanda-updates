@@ -3,6 +3,37 @@
     <channel>
         <title>Clipanda</title>
         <item>
+            <title>0.1.0-beta.4</title>
+            <sparkle:channel>beta</sparkle:channel>
+            <pubDate>Sat, 26 Dec 2026 21:03:41 +0200</pubDate>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>0.1.0-beta.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:fullReleaseNotesLink>
+                https://appitstudio.github.io/clipanda-updates/release-notes.html</sparkle:fullReleaseNotesLink>
+            <description><![CDATA[
+        <h2>Clipanda 0.1.0 Beta 4 — Your first video, much sooner! 🐼</h2>
+        <h3>New</h3>
+        <ul>
+        <li><strong>Start right from your code:</strong> add your app’s code folder and Clipanda builds the app kit and makes your first videos straight away. It doesn’t open your app or take over your Mac.</li>
+        <li><strong>Learn the real app when you want more:</strong> once your first videos are ready, Clipanda asks if they look like your real app. If they aren’t close enough, let it learn the running app and update the kit. Your finished videos stay.</li>
+        </ul>
+        <h3>Improved</h3>
+        <ul>
+        <li><strong>Simpler setup:</strong> the Mac permissions are now optional, but strongly recommended. Clipanda needs them only to learn your real app.</li>
+        <li><strong>Clearer first steps:</strong> the welcome guide and New Project show what happens next and how long it takes. No code folder or screenshots? Clipanda learns your running app first, as before.</li>
+        <li><strong>A real way forward:</strong> if Clipanda can’t find enough in your code, it offers to learn the real app or lets you pick another folder.</li>
+        </ul>
+        <h3>Fixed</h3>
+        <ul>
+        <li><strong>Vertical videos that missed the best part:</strong> in some Vertical videos the camera stayed on a long effect while the next click happened outside the picture. It now follows the click. To fix a Vertical video you already have, make it again.</li>
+        </ul>
+        <p>Requires an Apple silicon Mac running macOS 13 or later and a Clipanda license key.</p>
+            ]]></description>
+
+            <enclosure url="https://github.com/AppitStudio/clipanda-updates/releases/download/v0.1.0-beta.4/Clipanda.dmg" length="147228669" type="application/octet-stream" sparkle:edSignature="d6+EI0reZXEaBbwXUmca/4SgMU1zvDKEMDKYt5pMEBJFIPhtBRhVXfJ22FEmn4hpl7vjTE1ec6GFS2kKNDQnAg=="/>
+        </item>
+        <item>
             <title>0.1.0-beta.3</title>
             <sparkle:channel>beta</sparkle:channel>
             <pubDate>Sat, 26 Dec 2026 16:01:42 +0200</pubDate>
