@@ -3,6 +3,30 @@
     <channel>
         <title>Clipanda</title>
         <item>
+            <title>0.1.0-beta.5</title>
+            <sparkle:channel>beta</sparkle:channel>
+            <pubDate>Sat, 26 Dec 2026 22:05:44 +0200</pubDate>
+            <sparkle:version>6</sparkle:version>
+            <sparkle:shortVersionString>0.1.0-beta.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:fullReleaseNotesLink>
+                https://appitstudio.github.io/clipanda-updates/release-notes.html</sparkle:fullReleaseNotesLink>
+            <description><![CDATA[
+                <h2>Clipanda 0.1.0 Beta 5 — Your projects stay where you put them! 🐼</h2>
+                <h3>New</h3>
+                <ul>
+                <li><strong>Your own order:</strong> drag a project to where you want it, and it stays there. Changed your mind halfway? Press Escape. With the keyboard, hold Option and use the arrow keys.</li>
+                </ul>
+                <h3>Improved</h3>
+                <ul>
+                <li><strong>No more jumping around:</strong> opening a project no longer moves it to the front. Projects are now listed by when you made them, and a new one always goes last.</li>
+                </ul>
+                <p>Requires an Apple silicon Mac running macOS 13 or later and a Clipanda license key.</p>
+            ]]></description>
+
+            <enclosure url="https://github.com/AppitStudio/clipanda-updates/releases/download/v0.1.0-beta.5/Clipanda.dmg" length="147244224" type="application/octet-stream" sparkle:edSignature="5hEXZZmmyVWL8IW7Z7DKvO83E8bIB+MQ4wn4gD8gBlx4+cUxb/B2U1BV1kGBmi/jeHBNOQ1+jU1//0uciHVQAA=="/>
+        </item>
+        <item>
             <title>0.1.0-beta.4</title>
             <sparkle:channel>beta</sparkle:channel>
             <pubDate>Sat, 26 Dec 2026 21:03:41 +0200</pubDate>
