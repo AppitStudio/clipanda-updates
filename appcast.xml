@@ -3,6 +3,38 @@
     <channel>
         <title>Clipanda</title>
         <item>
+            <title>0.1.0-beta.6</title>
+            <sparkle:channel>beta</sparkle:channel>
+            <pubDate>Mon, 28 Dec 2026 13:37:37 +0200</pubDate>
+            <sparkle:version>7</sparkle:version>
+            <sparkle:shortVersionString>0.1.0-beta.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:fullReleaseNotesLink>
+                https://appitstudio.github.io/clipanda-updates/release-notes.html</sparkle:fullReleaseNotesLink>
+            <description><![CDATA[
+                        <h2>Clipanda 0.1.0 Beta 6 — Post your videos right from Clipanda! 🐼</h2>
+                        <h3>New</h3>
+                        <ul>
+                        <li><strong>Connect your Postiz:</strong> use Postiz Cloud or your own server, and choose which accounts each project posts to. You’ll find it in Publishing.</li>
+                        <li><strong>Schedule or post now:</strong> send a finished video to X, Threads, Bluesky, Mastodon, LinkedIn, Instagram, YouTube or Facebook. You can move or cancel a planned post too. Nothing goes out until you press Schedule or Post Now.</li>
+                        <li><strong>See what happened to every post:</strong> planned, live or failed, your calendar and videos follow along. Clipanda checks once an hour, or whenever you press Sync Now. Posts you already planned in Postiz are matched to their videos.</li>
+                        <li><strong>Let your AI assistant set it up:</strong> press Copy AI Instructions and paste them into an assistant on your Mac. It connects Postiz and picks the accounts for each project. You confirm once, in Clipanda.</li>
+                        <li><strong>Edit your post copy in Clipanda:</strong> read, change and copy the text for each platform in one place, or ask for a new draft for just one of them.</li>
+                        </ul>
+                        <h3>Improved</h3>
+                        <ul>
+                        <li><strong>Post copy where you need it:</strong> when you schedule a post, Show Post Copy lists the texts your video already has. Nothing for that platform yet? Press Generate Post.</li>
+                        <li><strong>Links that read naturally:</strong> new posts for X, Threads, Bluesky, Mastodon and Reddit mention your website as part of the sentence instead of adding a bare link at the end.</li>
+                        <li><strong>A shorter clip menu:</strong> a finished video’s menu now has just the five things you use most.</li>
+                        <li><strong>Remove platforms you don’t use:</strong> take a platform off a video’s Publishing list with one click.</li>
+                        </ul>
+                        <p>TikTok and Reddit posts can’t be sent from Clipanda yet, but you can still keep track of them there.</p>
+                        <p>Requires an Apple silicon Mac running macOS 13 or later and a Clipanda license key.</p>
+            ]]></description>
+
+            <enclosure url="https://github.com/AppitStudio/clipanda-updates/releases/download/v0.1.0-beta.6/Clipanda.dmg" length="147432539" type="application/octet-stream" sparkle:edSignature="Q8qmmb6NZND4Wo6BTcCEH0PcS6Fel8yDoBVnd1oqMlYiuOymNLpX5hpKsMn/CWbHWQ4mC33nSn4nQTYM6V7yDQ=="/>
+        </item>
+        <item>
             <title>0.1.0-beta.5</title>
             <sparkle:channel>beta</sparkle:channel>
             <pubDate>Sat, 26 Dec 2026 22:05:44 +0200</pubDate>
