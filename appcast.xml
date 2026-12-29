@@ -3,6 +3,40 @@
     <channel>
         <title>Clipanda</title>
         <item>
+            <title>0.1.0</title>
+            <pubDate>Tue, 29 Dec 2026 23:07:02 +0200</pubDate>
+            <sparkle:version>10</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:fullReleaseNotesLink>
+                https://appitstudio.github.io/clipanda-updates/release-notes.html</sparkle:fullReleaseNotesLink>
+            <description><![CDATA[
+        <h2>Clipanda 0.1.0 — Meet Clipanda, your app’s own video maker! 🐼</h2>
+        <p>Clipanda turns your app into short videos with your own AI, and you can edit every one of them. This is the first public version. Thank you for being here from day one!</p>
+        <h3>Make videos</h3>
+        <ul>
+        <li><strong>Start from what you have:</strong> add your app’s code folder, website or a few screenshots. Clipanda builds an app kit with your app’s screens and reuses it for every video.</li>
+        <li><strong>Your first two videos:</strong> follow along while Clipanda reads your code, builds the kit (up to 40 minutes for a big app) and makes them. You can work on another project meanwhile, or stop and pick it up later.</li>
+        <li><strong>It learns what you like:</strong> say what to keep or change, or add a video whose style you love. Clipanda remembers it for that app.</li>
+        <li><strong>Learn the real app:</strong> want videos even closer to your Mac app? Let Clipanda open it, click through it and update the kit.</li>
+        </ul>
+        <h3>Edit and export</h3>
+        <ul>
+        <li><strong>Everything stays editable:</strong> change the camera, timing, captions, background and sound yourself, or describe the change and let your AI do it.</li>
+        <li><strong>The right shape for every place:</strong> make full screen, vertical and square versions of the same story.</li>
+        </ul>
+        <h3>Plan and post</h3>
+        <ul>
+        <li><strong>Post copy included:</strong> get a draft for each platform and edit it in Clipanda.</li>
+        <li><strong>Schedule with Postiz:</strong> connect Postiz Cloud or your own server to post to X, Threads, Bluesky, Mastodon, LinkedIn, Instagram, YouTube or Facebook. Nothing goes out until you press Schedule or Post Now.</li>
+        <li><strong>One calendar:</strong> see what’s planned, live or failed across all your projects.</li>
+        </ul>
+        <p>You need a Mac with Apple silicon, macOS 13 or later, a Clipanda license key and an AI service such as Claude Code or Codex on your own plan. Web app support is in beta.</p>
+            ]]></description>
+
+            <enclosure url="https://github.com/AppitStudio/clipanda-updates/releases/download/v0.1.0/Clipanda.dmg" length="150176656" type="application/octet-stream" sparkle:edSignature="tPzzetV7GnBvemUPGwXS2MypMlvzkMgUME3JadaiL+wgNPbKI1Pf2wAKNaxjb61qYP+wytLXTOE5EC2Nwr+hDw=="/>
+        </item>
+        <item>
             <title>0.1.0-beta.8</title>
             <sparkle:channel>beta</sparkle:channel>
             <pubDate>Tue, 29 Dec 2026 23:02:25 +0200</pubDate>
