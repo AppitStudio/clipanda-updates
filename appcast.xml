@@ -3,6 +3,24 @@
     <channel>
         <title>Clipanda</title>
         <item>
+            <title>0.1.1</title>
+            <pubDate>Tue, 29 Dec 2026 23:22:21 +0200</pubDate>
+            <sparkle:version>12</sparkle:version>
+            <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:fullReleaseNotesLink>
+                https://appitstudio.github.io/clipanda-updates/release-notes.html</sparkle:fullReleaseNotesLink>
+            <description><![CDATA[
+        <h2>Clipanda 0.1.1 — A new face in your Dock! 🐼</h2>
+        <h3>New</h3>
+        <ul>
+        <li><strong>New app icon:</strong> Clipanda has a new app icon: the panda you already know from the website and the app. You’ll see it in the Dock, in Finder and when you install Clipanda.</li>
+        </ul>
+            ]]></description>
+
+            <enclosure url="https://github.com/AppitStudio/clipanda-updates/releases/download/v0.1.1/Clipanda.dmg" length="150706877" type="application/octet-stream" sparkle:edSignature="8AFGAQclS0oq07cpoaX8NuNJEcFKjIA10sy4tT2IPD2MuFQaK5Q2vkN3+ZOgbDDyVDSoHxKw0MMuGD2447abCw=="/>
+        </item>
+        <item>
             <title>0.1.1-beta.1</title>
             <sparkle:channel>beta</sparkle:channel>
             <pubDate>Tue, 29 Dec 2026 23:17:51 +0200</pubDate>
