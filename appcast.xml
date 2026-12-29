@@ -3,6 +3,36 @@
     <channel>
         <title>Clipanda</title>
         <item>
+            <title>0.1.0-beta.8</title>
+            <sparkle:channel>beta</sparkle:channel>
+            <pubDate>Tue, 29 Dec 2026 23:02:25 +0200</pubDate>
+            <sparkle:version>9</sparkle:version>
+            <sparkle:shortVersionString>0.1.0-beta.8</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:fullReleaseNotesLink>
+                https://appitstudio.github.io/clipanda-updates/release-notes.html</sparkle:fullReleaseNotesLink>
+            <description><![CDATA[
+        <h2>Clipanda 0.1.0 Beta 8 — A warmer welcome and your first two videos! 🐼</h2>
+        <h3>New</h3>
+        <ul>
+        <li><strong>A new first run:</strong> choose your app, add its code, website or screenshots, and connect your AI service, one simple step at a time.</li>
+        <li><strong>Your first two videos:</strong> follow along while Clipanda reads your code, builds your app kit (up to 40 minutes for a big app) and makes them. You can switch to another project while it works, or stop and pick it up later.</li>
+        <li><strong>Tell Clipanda what to change:</strong> watch your first videos, write what to keep or fix, and Clipanda remembers it for that app. Want new versions right away? Your originals stay in version history.</li>
+        <li><strong>Learn from a video you like:</strong> add an example video before you start, and Clipanda follows its pacing, captions and camera work.</li>
+        <li><strong>Publishing reminders:</strong> plan a post you’ll share yourself in the publishing calendar. A reminder never posts anything.</li>
+        </ul>
+        <h3>Improved</h3>
+        <ul>
+        <li><strong>A clearer workspace:</strong> Clips, Features, Publishing and your project’s tools now sit together in a sidebar.</li>
+        <li><strong>Release status for each feature:</strong> mark a feature as released, beta or coming soon, and new videos show unreleased ones as a preview.</li>
+        <li><strong>Simpler exporting:</strong> audio and range choices are now together in Export Options.</li>
+        </ul>
+        <p>Requires an Apple silicon Mac running macOS 13 or later and a Clipanda license key.</p>
+            ]]></description>
+
+            <enclosure url="https://github.com/AppitStudio/clipanda-updates/releases/download/v0.1.0-beta.8/Clipanda.dmg" length="150178356" type="application/octet-stream" sparkle:edSignature="wUM7e6Y0D+AM83jXRIp6v86KG8nUANUj8ppjLf2XIkojOE1gafqWDliTnhClFgrhC27DZOj3R13JFZbfvrXDCg=="/>
+        </item>
+        <item>
             <title>0.1.0-beta.7</title>
             <sparkle:channel>beta</sparkle:channel>
             <pubDate>Mon, 28 Dec 2026 14:35:31 +0200</pubDate>
