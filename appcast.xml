@@ -3,6 +3,29 @@
     <channel>
         <title>Clipanda</title>
         <item>
+            <title>0.1.2-beta.1</title>
+            <sparkle:channel>beta</sparkle:channel>
+            <pubDate>Wed, 30 Dec 2026 11:56:15 +0200</pubDate>
+            <sparkle:version>13</sparkle:version>
+            <sparkle:shortVersionString>0.1.2-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:fullReleaseNotesLink>
+                https://appitstudio.github.io/clipanda-updates/release-notes.html</sparkle:fullReleaseNotesLink>
+            <description><![CDATA[
+                <h2>Clipanda 0.1.2 beta 1 — Your first videos, all the way to the end! 🎬</h2>
+                <h3>Fixed</h3>
+                <ul>
+                <li><strong>First videos finish:</strong> the final check could stop a video with “Video creation paused”, even though nothing was wrong with it. Now it keeps going, and tells your AI what to correct when something really is off.</li>
+                <li><strong>Fewer AI rewrites:</strong> Clipanda no longer mistakes a good step for a missing or blurred one, so your AI spends less time redoing videos that were already fine.</li>
+                <li><strong>Smoother pointer:</strong> the pointer now finishes a drag before it moves on to the next button.</li>
+                <li><strong>Videos that start on another view:</strong> steps now play on the view your video opens with.</li>
+                </ul>
+                <p>Was a video paused in 0.1.1? Update, then make it again.</p>
+            ]]></description>
+
+            <enclosure url="https://github.com/AppitStudio/clipanda-updates/releases/download/v0.1.2-beta.1/Clipanda.dmg" length="150697884" type="application/octet-stream" sparkle:edSignature="KTSMmvfcmGbWBAtvKeVHNqOL4HvK5DN17BP0+SBGkeWZSZnef3TS5czw1pGQQjuOktHzo6EFgzNkkSzzcGipBQ=="/>
+        </item>
+        <item>
             <title>0.1.1</title>
             <pubDate>Tue, 29 Dec 2026 23:22:21 +0200</pubDate>
             <sparkle:version>12</sparkle:version>
