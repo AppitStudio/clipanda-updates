@@ -1,6 +1,5 @@
-VERSION: 0.1.2
+VERSION: 0.1.3
 DETAILS:
-bug fix: First videos finish — The final check could stop a video with “Video creation paused”, even though nothing was wrong with it. Now it keeps going, and tells your AI what to correct when something really is off.
-bug fix: Fewer AI rewrites — Clipanda no longer mistakes a good step for a missing or blurred one, so your AI spends less time redoing videos that were already fine.
-bug fix: Smoother pointer — The pointer now finishes a drag before it moves on to the next button.
-bug fix: Videos that start on another view — Steps now play on the view your video opens with.
+new: See what’s being worked on — Each project’s card on the Projects screen now shows what Clipanda is doing there, live, like “Making 3 videos” or “Making videos · 1 of 3 ready”.
+new: Know when it’s done — A finished project is marked “3 videos ready” until you open it, even if you quit Clipanda in between. If a video couldn’t be finished, the card tells you that too.
+bug fix: No more false warning — A small orange “unknown target” message could show for a few seconds while a video was loading, even though nothing was wrong. It’s gone.
