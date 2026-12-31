@@ -3,6 +3,34 @@
     <channel>
         <title>Clipanda</title>
         <item>
+            <title>0.1.4-beta.1</title>
+            <sparkle:channel>beta</sparkle:channel>
+            <pubDate>Thu, 31 Dec 2026 23:54:53 +0200</pubDate>
+            <sparkle:version>17</sparkle:version>
+            <sparkle:shortVersionString>0.1.4-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:fullReleaseNotesLink>
+                https://appitstudio.github.io/clipanda-updates/release-notes.html</sparkle:fullReleaseNotesLink>
+            <description><![CDATA[
+        <h2>Clipanda 0.1.4 beta 1 — Tell Clipanda what to change! 📝</h2>
+        <h3>New</h3>
+        <ul>
+        <li><strong>Production notes:</strong> tell Clipanda how your app works and what to change, in your own words, and every future video follows it. You’ll find the new button at the top of your clips.</li>
+        <li><strong>Redo the clips you pick:</strong> choose existing clips and Clipanda makes them again with your notes. Only the ones you select change, and the originals stay in version history. Clips you’ve already published are left alone.</li>
+        <li><strong>Show it an example:</strong> add an example video to your notes, and Clipanda learns its style for this project.</li>
+        <li><strong>Watch right on the board:</strong> press Play on a finished video or a saved cut and it opens right there, no longer in another app.</li>
+        </ul>
+        <h3>Improved</h3>
+        <ul>
+        <li><strong>Smoother playback in the editor:</strong> pressing Play shows your finished video whenever it matches what’s in the editor. The moment you pause or change something, you’re back in the live view.</li>
+        <li><strong>Every video in its place:</strong> while Clipanda makes several videos, each one shows its own progress in the grid, and one Stop generation button stops them all.</li>
+        <li><strong>Simpler project cards:</strong> each project now shows one clear mark: In progress, Queued, Done or Needs attention.</li>
+        </ul>
+            ]]></description>
+
+            <enclosure url="https://github.com/AppitStudio/clipanda-updates/releases/download/v0.1.4-beta.1/Clipanda.dmg" length="150654569" type="application/octet-stream" sparkle:edSignature="ZjlO1812UJeJIIi7jr5i2i3jCxqzqRRFuGB/qEsJC3qcNSChHviQNFbGXtRv08ItvVpvsG3RyRfC7uXQ39JbAw=="/>
+        </item>
+        <item>
             <title>0.1.3</title>
             <pubDate>Wed, 30 Dec 2026 17:49:32 +0200</pubDate>
             <sparkle:version>16</sparkle:version>
