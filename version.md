@@ -1,5 +1,9 @@
-VERSION: 0.1.3
+VERSION: 0.1.4
 DETAILS:
-new: See what’s being worked on — Each project’s card on the Projects screen now shows what Clipanda is doing there, live, like “Making 3 videos” or “Making videos · 1 of 3 ready”.
-new: Know when it’s done — A finished project is marked “3 videos ready” until you open it, even if you quit Clipanda in between. If a video couldn’t be finished, the card tells you that too.
-bug fix: No more false warning — A small orange “unknown target” message could show for a few seconds while a video was loading, even though nothing was wrong. It’s gone.
+new: Production notes — Tell Clipanda how your app works and what to change, in your own words, and every future video follows it. You’ll find the new button at the top of your clips.
+new: Redo the clips you pick — Choose existing clips and Clipanda makes them again with your notes. Only the ones you select change, and the originals stay in version history. Clips you’ve already published are left alone.
+new: Show it an example — Add an example video to your notes, and Clipanda learns its style for this project.
+new: Watch right on the board — Press Play on a finished video or a saved cut and it opens right there, no longer in another app.
+improved: Smoother playback in the editor — Pressing Play shows your finished video whenever it matches what’s in the editor. The moment you pause or change something, you’re back in the live view.
+improved: Every video in its place — While Clipanda makes several videos, each one shows its own progress in the grid, and one Stop generation button stops them all.
+improved: Simpler project cards — Each project now shows one clear mark: In progress, Queued, Done or Needs attention.
