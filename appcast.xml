@@ -3,6 +3,34 @@
     <channel>
         <title>Clipanda</title>
         <item>
+            <title>0.1.5-beta.2</title>
+            <sparkle:channel>beta</sparkle:channel>
+            <pubDate>Sat, 02 Jan 2027 13:51:30 +0200</pubDate>
+            <sparkle:version>20</sparkle:version>
+            <sparkle:shortVersionString>0.1.5-beta.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:fullReleaseNotesLink>
+                https://appitstudio.github.io/clipanda-updates/release-notes.html</sparkle:fullReleaseNotesLink>
+            <description><![CDATA[
+                        <h2>Clipanda 0.1.5 beta 2 — Your app’s own videos, now in motion! 🎬</h2>
+                        <h3>New</h3>
+                        <ul>
+                        <li><strong>Videos inside your app:</strong> if your app plays its own video previews, they can now play in your clips too, in both the exported video and the editor. They play silently, in a loop.</li>
+                        <li><strong>Add them to an app kit you already have:</strong> make sure your project’s code folder contains the video files (MP4, MOV, M4V or WebM), open App Kit and click Rebuild App Kit. Then export your clips again. A kit holds up to 24 videos, and each one plays its first 30 seconds.</li>
+                        </ul>
+                        <h3>Fixed</h3>
+                        <ul>
+                        <li><strong>Clips for bigger apps with Codex:</strong> once your app kit had many screens and details, every clip could end with “Request refused”. Large app kits now work.</li>
+                        </ul>
+                        <h3>Improved</h3>
+                        <ul>
+                        <li><strong>Fewer failed clips:</strong> when the AI gets the name of something in your app wrong, Clipanda now shows it the closest matches so it can correct just that.</li>
+                        </ul>
+            ]]></description>
+
+            <enclosure url="https://github.com/AppitStudio/clipanda-updates/releases/download/v0.1.5-beta.2/Clipanda.dmg" length="150649559" type="application/octet-stream" sparkle:edSignature="WlZMX4NREUZE0NtcRYPyLjfA6b5npUfybtK7zE7jnNnYH9z7seneqAbby/GMFZCV9tP/0v6LPpHsMyl2ofXFDA=="/>
+        </item>
+        <item>
             <title>0.1.5-beta.1</title>
             <sparkle:channel>beta</sparkle:channel>
             <pubDate>Sat, 02 Jan 2027 08:30:14 +0200</pubDate>
