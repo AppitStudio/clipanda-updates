@@ -3,6 +3,35 @@
     <channel>
         <title>Clipanda</title>
         <item>
+            <title>0.1.5-beta.1</title>
+            <sparkle:channel>beta</sparkle:channel>
+            <pubDate>Sat, 02 Jan 2027 08:30:14 +0200</pubDate>
+            <sparkle:version>19</sparkle:version>
+            <sparkle:shortVersionString>0.1.5-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:fullReleaseNotesLink>
+                https://appitstudio.github.io/clipanda-updates/release-notes.html</sparkle:fullReleaseNotesLink>
+            <description><![CDATA[
+                <h2>Clipanda 0.1.5 beta 1 — App kits that finish! 🧰</h2>
+                <h3>Fixed</h3>
+                <ul>
+                <li><strong>App kits with lots of pictures:</strong> if your app loads its pictures only when you scroll to them, building the app kit could get stuck for an hour and end with “the renderer did not answer”. Now the pictures load right away, and one that can’t load no longer holds up the rest.</li>
+                <li><strong>Picks up what it missed:</strong> actions that were left out because of this are tried again the next time your app kit is built.</li>
+                </ul>
+                <h3>Improved</h3>
+                <ul>
+                <li><strong>Missing a screen? Just say where it is:</strong> when a video needs a screen your app kit doesn’t have, answer with the file it’s in. Clipanda draws it from your code, adds it to the app kit and then makes the video.</li>
+                </ul>
+                <h3>New</h3>
+                <ul>
+                <li><strong>Export Diagnostics:</strong> something not working? Choose Help › Export Diagnostics to save recent logs, errors and performance in one file you can send to support. It leaves out your keys, your source files and your AI conversations, and Clipanda never sends it by itself.</li>
+                </ul>
+                <p>Did your app kit fail in 0.1.4? Update, then build it again.</p>
+            ]]></description>
+
+            <enclosure url="https://github.com/AppitStudio/clipanda-updates/releases/download/v0.1.5-beta.1/Clipanda.dmg" length="150590025" type="application/octet-stream" sparkle:edSignature="Bo3TBpndnqPdfckDCfRiNr+2yu5v5olUMJmYEGLjZ6DlnvpXWcWe/IemWyjrU8XrGILxMzveCrqlp5LJgOoNAQ=="/>
+        </item>
+        <item>
             <title>0.1.4</title>
             <pubDate>Thu, 31 Dec 2026 23:56:26 +0200</pubDate>
             <sparkle:version>18</sparkle:version>
